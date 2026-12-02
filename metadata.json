@@ -1,0 +1,6 @@
+{
+  "name": "LestariKita — Kampanye Hidup Minim Sampah & Edukasi Keberlanjutan",
+  "description": "Landing page kampanye hidup minim sampah, edukasi sustainability prinsip 5R, panduan pemanfaatan barang bekas (upcycling), dan kalkulator jejak sampah rumah tangga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
